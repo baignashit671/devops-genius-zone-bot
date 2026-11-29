@@ -478,5 +478,37 @@
     "content_source": "gemini:gemini-flash-lite-latest",
     "contains_synthetic_media": false,
     "test_mode": false
+  },
+  {
+    "date": "2026-11-29",
+    "slot": 0,
+    "index": 26,
+    "format": "VERSUS",
+    "area": "Ansible",
+    "title": "Ansible block vs task: Stop writing messy playbooks",
+    "video_id": "7Aq_w0x2-qU",
+    "url": "https://youtube.com/shorts/7Aq_w0x2-qU",
+    "duration_sec": 26.7,
+    "host": false,
+    "terminal_scenes": 3,
+    "content_source": "gemini:gemini-flash-lite-latest",
+    "contains_synthetic_media": false,
+    "test_mode": false
+  },
+  {
+    "date": "2026-11-29",
+    "slot": 1,
+    "index": 27,
+    "format": "CAREER",
+    "area": "AWS",
+    "title": "AWS Skills To Learn Next For Higher Pay",
+    "video_id": "Xeq2fwgC12I",
+    "url": "https://youtube.com/shorts/Xeq2fwgC12I",
+    "duration_sec": 38.8,
+    "host": false,
+    "terminal_scenes": 0,
+    "content_source": "gemini:gemini-flash-lite-latest",
+    "contains_synthetic_media": false,
+    "test_mode": false
   }
 ]
