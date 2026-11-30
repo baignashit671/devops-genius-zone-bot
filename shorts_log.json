@@ -542,5 +542,37 @@
     "content_source": "gemini:gemini-flash-lite-latest",
     "contains_synthetic_media": true,
     "test_mode": false
+  },
+  {
+    "date": "2026-12-01",
+    "slot": 0,
+    "index": 30,
+    "format": "COMMAND",
+    "area": "Git",
+    "title": "git log command that finds who broke production instantly",
+    "video_id": "R5YHIlxrHGc",
+    "url": "https://youtube.com/shorts/R5YHIlxrHGc",
+    "duration_sec": 27.4,
+    "host": true,
+    "terminal_scenes": 1,
+    "content_source": "gemini:gemini-flash-lite-latest",
+    "contains_synthetic_media": true,
+    "test_mode": false
+  },
+  {
+    "date": "2026-12-01",
+    "slot": 1,
+    "index": 31,
+    "format": "INTERVIEW",
+    "area": "Helm and GitOps (Argo CD)",
+    "title": "GitOps Interview Question: Helm vs Argo CD Answered",
+    "video_id": "bH_brr2oyr0",
+    "url": "https://youtube.com/shorts/bH_brr2oyr0",
+    "duration_sec": 33.9,
+    "host": true,
+    "terminal_scenes": 1,
+    "content_source": "gemini:gemini-flash-lite-latest",
+    "contains_synthetic_media": true,
+    "test_mode": false
   }
 ]
