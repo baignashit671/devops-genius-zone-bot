@@ -510,5 +510,37 @@
     "content_source": "gemini:gemini-flash-lite-latest",
     "contains_synthetic_media": false,
     "test_mode": false
+  },
+  {
+    "date": "2026-11-30",
+    "slot": 0,
+    "index": 28,
+    "format": "ROADMAP",
+    "area": "DevSecOps",
+    "title": "devsecops roadmap US hiring managers actually expect",
+    "video_id": "ijU3GmEj1Eo",
+    "url": "https://youtube.com/shorts/ijU3GmEj1Eo",
+    "duration_sec": 40.3,
+    "host": true,
+    "terminal_scenes": 0,
+    "content_source": "gemini:gemini-flash-lite-latest",
+    "contains_synthetic_media": true,
+    "test_mode": false
+  },
+  {
+    "date": "2026-11-30",
+    "slot": 1,
+    "index": 29,
+    "format": "TOP_N",
+    "area": "Docker",
+    "title": "Docker Commands Every DevOps Engineer Uses Daily",
+    "video_id": "k9hz2NvbbpY",
+    "url": "https://youtube.com/shorts/k9hz2NvbbpY",
+    "duration_sec": 30.6,
+    "host": true,
+    "terminal_scenes": 0,
+    "content_source": "gemini:gemini-flash-lite-latest",
+    "contains_synthetic_media": true,
+    "test_mode": false
   }
 ]
