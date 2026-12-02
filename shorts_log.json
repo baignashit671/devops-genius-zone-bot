@@ -574,5 +574,37 @@
     "content_source": "gemini:gemini-flash-lite-latest",
     "contains_synthetic_media": true,
     "test_mode": false
+  },
+  {
+    "date": "2026-12-02",
+    "slot": 0,
+    "index": 32,
+    "format": "MISTAKE",
+    "area": "CI/CD with GitHub Actions",
+    "title": "GitHub Actions secret mistake leaking production keys",
+    "video_id": "0P1SWPnPnPM",
+    "url": "https://youtube.com/shorts/0P1SWPnPnPM",
+    "duration_sec": 33.6,
+    "host": true,
+    "terminal_scenes": 2,
+    "content_source": "gemini:gemini-flash-lite-latest",
+    "contains_synthetic_media": true,
+    "test_mode": false
+  },
+  {
+    "date": "2026-12-02",
+    "slot": 1,
+    "index": 33,
+    "format": "VERSUS",
+    "area": "AI tools for DevOps engineers",
+    "title": "GitHub Copilot vs Cursor: Stop using the wrong AI tool",
+    "video_id": "rl9H_fzDmdc",
+    "url": "https://youtube.com/shorts/rl9H_fzDmdc",
+    "duration_sec": 31.8,
+    "host": true,
+    "terminal_scenes": 0,
+    "content_source": "gemini:gemini-flash-lite-latest",
+    "contains_synthetic_media": true,
+    "test_mode": false
   }
 ]
