@@ -606,5 +606,37 @@
     "content_source": "gemini:gemini-flash-lite-latest",
     "contains_synthetic_media": true,
     "test_mode": false
+  },
+  {
+    "date": "2026-12-03",
+    "slot": 0,
+    "index": 34,
+    "format": "CAREER",
+    "area": "Terraform",
+    "title": "Terraform skills to reach senior DevOps pay",
+    "video_id": "D-QdME1kaBc",
+    "url": "https://youtube.com/shorts/D-QdME1kaBc",
+    "duration_sec": 55.5,
+    "host": false,
+    "terminal_scenes": 1,
+    "content_source": "gemini:gemini-flash-latest",
+    "contains_synthetic_media": false,
+    "test_mode": false
+  },
+  {
+    "date": "2026-12-03",
+    "slot": 1,
+    "index": 35,
+    "format": "ROADMAP",
+    "area": "Monitoring with Prometheus and Grafana",
+    "title": "Prometheus and Grafana Roadmap US Hiring Managers Expect",
+    "video_id": "puS8mxzoPAY",
+    "url": "https://youtube.com/shorts/puS8mxzoPAY",
+    "duration_sec": 45.2,
+    "host": false,
+    "terminal_scenes": 0,
+    "content_source": "gemini:gemini-flash-lite-latest",
+    "contains_synthetic_media": false,
+    "test_mode": false
   }
 ]
