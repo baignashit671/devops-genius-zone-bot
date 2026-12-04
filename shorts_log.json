@@ -638,5 +638,37 @@
     "content_source": "gemini:gemini-flash-lite-latest",
     "contains_synthetic_media": false,
     "test_mode": false
+  },
+  {
+    "date": "2026-12-04",
+    "slot": 0,
+    "index": 36,
+    "format": "TOP_N",
+    "area": "Kubernetes",
+    "title": "Kubernetes troubleshooting commands US hiring managers expect",
+    "video_id": "nSf426TBVwY",
+    "url": "https://youtube.com/shorts/nSf426TBVwY",
+    "duration_sec": 34.3,
+    "host": true,
+    "terminal_scenes": 0,
+    "content_source": "gemini:gemini-flash-lite-latest",
+    "contains_synthetic_media": true,
+    "test_mode": false
+  },
+  {
+    "date": "2026-12-04",
+    "slot": 1,
+    "index": 37,
+    "format": "COMMAND",
+    "area": "Linux for DevOps",
+    "title": "curl command line flag that saves hours of API debugging",
+    "video_id": "_y2MVB8HjaY",
+    "url": "https://youtube.com/shorts/_y2MVB8HjaY",
+    "duration_sec": 31.7,
+    "host": true,
+    "terminal_scenes": 1,
+    "content_source": "gemini:gemini-flash-lite-latest",
+    "contains_synthetic_media": true,
+    "test_mode": false
   }
 ]
