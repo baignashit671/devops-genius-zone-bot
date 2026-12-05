@@ -670,5 +670,37 @@
     "content_source": "gemini:gemini-flash-lite-latest",
     "contains_synthetic_media": true,
     "test_mode": false
+  },
+  {
+    "date": "2026-12-05",
+    "slot": 0,
+    "index": 38,
+    "format": "INTERVIEW",
+    "area": "Ansible",
+    "title": "ansible interview questions seniors ace easily",
+    "video_id": "LjYS7HNQTjc",
+    "url": "https://youtube.com/shorts/LjYS7HNQTjc",
+    "duration_sec": 48.9,
+    "host": false,
+    "terminal_scenes": 3,
+    "content_source": "gemini:gemini-flash-latest",
+    "contains_synthetic_media": false,
+    "test_mode": false
+  },
+  {
+    "date": "2026-12-05",
+    "slot": 1,
+    "index": 39,
+    "format": "MISTAKE",
+    "area": "AWS",
+    "title": "AWS EC2 Security Mistake Leaking Your IAM Keys",
+    "video_id": "mA5lz420JOM",
+    "url": "https://youtube.com/shorts/mA5lz420JOM",
+    "duration_sec": 56.1,
+    "host": false,
+    "terminal_scenes": 2,
+    "content_source": "gemini:gemini-flash-latest",
+    "contains_synthetic_media": false,
+    "test_mode": false
   }
 ]
