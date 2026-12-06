@@ -702,5 +702,37 @@
     "content_source": "gemini:gemini-flash-latest",
     "contains_synthetic_media": false,
     "test_mode": false
+  },
+  {
+    "date": "2026-12-06",
+    "slot": 0,
+    "index": 40,
+    "format": "VERSUS",
+    "area": "DevSecOps",
+    "title": "SAST vs DAST: Stop Mixing Up DevSecOps Scanners",
+    "video_id": "SJf3CXDSLHs",
+    "url": "https://youtube.com/shorts/SJf3CXDSLHs",
+    "duration_sec": 49.6,
+    "host": false,
+    "terminal_scenes": 0,
+    "content_source": "gemini:gemini-flash-latest",
+    "contains_synthetic_media": false,
+    "test_mode": false
+  },
+  {
+    "date": "2026-12-06",
+    "slot": 1,
+    "index": 41,
+    "format": "CAREER",
+    "area": "Docker",
+    "title": "Skills After Docker That Boost Your Salary",
+    "video_id": "ak-V-Gl0CgQ",
+    "url": "https://youtube.com/shorts/ak-V-Gl0CgQ",
+    "duration_sec": 55.5,
+    "host": false,
+    "terminal_scenes": 1,
+    "content_source": "gemini:gemini-flash-latest",
+    "contains_synthetic_media": false,
+    "test_mode": false
   }
 ]
