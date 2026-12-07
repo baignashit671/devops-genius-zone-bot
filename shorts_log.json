@@ -766,5 +766,37 @@
     "content_source": "gemini:gemini-flash-lite-latest",
     "contains_synthetic_media": false,
     "test_mode": false
+  },
+  {
+    "date": "2026-12-08",
+    "slot": 0,
+    "index": 44,
+    "format": "COMMAND",
+    "area": "CI/CD with GitHub Actions",
+    "title": "GitHub Actions CLI Flag That Cuts CI Waiting Time",
+    "video_id": "5w-G3j7Z3Lw",
+    "url": "https://youtube.com/shorts/5w-G3j7Z3Lw",
+    "duration_sec": 47.0,
+    "host": false,
+    "terminal_scenes": 1,
+    "content_source": "gemini:gemini-flash-latest",
+    "contains_synthetic_media": false,
+    "test_mode": false
+  },
+  {
+    "date": "2026-12-08",
+    "slot": 1,
+    "index": 45,
+    "format": "INTERVIEW",
+    "area": "AI tools for DevOps engineers",
+    "title": "AI tools for devops interview question nailed",
+    "video_id": "ksS-DApoBfY",
+    "url": "https://youtube.com/shorts/ksS-DApoBfY",
+    "duration_sec": 34.4,
+    "host": false,
+    "terminal_scenes": 1,
+    "content_source": "gemini:gemini-flash-lite-latest",
+    "contains_synthetic_media": false,
+    "test_mode": false
   }
 ]
