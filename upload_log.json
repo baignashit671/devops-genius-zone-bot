@@ -3376,5 +3376,42 @@
     "burned_captions": true,
     "contains_synthetic_media": false,
     "test_mode": false
+  },
+  {
+    "day": 80,
+    "series": "ai-in-devops-2026",
+    "date": "2026-12-08",
+    "topic": "SLIs, SLAs, and SLOs Explained for DevOps Engineers",
+    "title": "SLIs SLAs and SLOs Explained for DevOps Engineers",
+    "video_id": "L2JvE3qSD7E",
+    "url": "https://youtube.com/watch?v=L2JvE3qSD7E",
+    "duration_min": 10.1,
+    "word_count": 1366,
+    "tags": [
+      "slis slas and slos",
+      "devops",
+      "devops engineer",
+      "cloud computing",
+      "aws",
+      "kubernetes",
+      "docker",
+      "cicd",
+      "terraform",
+      "github actions",
+      "learn devops",
+      "devops tutorial",
+      "devops career",
+      "tech career usa",
+      "devops 2026"
+    ],
+    "ai_generated": true,
+    "content_source": "gemini:gemini-flash-lite-latest",
+    "tts_engine": "kokoro",
+    "slides_engine": "pptx",
+    "terminal_scenes": 4,
+    "host_seconds": 0.0,
+    "burned_captions": true,
+    "contains_synthetic_media": false,
+    "test_mode": false
   }
 ]
