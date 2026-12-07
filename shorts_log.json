@@ -734,5 +734,37 @@
     "content_source": "gemini:gemini-flash-latest",
     "contains_synthetic_media": false,
     "test_mode": false
+  },
+  {
+    "date": "2026-12-07",
+    "slot": 0,
+    "index": 42,
+    "format": "ROADMAP",
+    "area": "Git",
+    "title": "Git roadmap US hiring managers actually expect",
+    "video_id": "o7OnNsDSOxo",
+    "url": "https://youtube.com/shorts/o7OnNsDSOxo",
+    "duration_sec": 42.6,
+    "host": false,
+    "terminal_scenes": 0,
+    "content_source": "gemini:gemini-flash-lite-latest",
+    "contains_synthetic_media": false,
+    "test_mode": false
+  },
+  {
+    "date": "2026-12-07",
+    "slot": 1,
+    "index": 43,
+    "format": "TOP_N",
+    "area": "Helm and GitOps (Argo CD)",
+    "title": "Helm template command to debug charts instantly",
+    "video_id": "ICbPoz4JXOs",
+    "url": "https://youtube.com/shorts/ICbPoz4JXOs",
+    "duration_sec": 28.5,
+    "host": false,
+    "terminal_scenes": 4,
+    "content_source": "gemini:gemini-flash-lite-latest",
+    "contains_synthetic_media": false,
+    "test_mode": false
   }
 ]
