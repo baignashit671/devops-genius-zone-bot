@@ -142,55 +142,7 @@ jobs:
       # ============================================================
       - name: Install FFmpeg
         shell: bash
-        run: |
-          set -euo pipefail
-          FFMPEG_URL="https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz"
-          echo "=========================================="
-          echo "Installing FFmpeg"
-          echo "=========================================="
-          echo "Downloading FFmpeg..."
-          curl -fL \
-            --retry 3 \
-            --retry-delay 5 \
-            "$FFMPEG_URL" \
-            -o ffmpeg.tar.xz
-          echo "Extracting FFmpeg..."
-          tar -xf ffmpeg.tar.xz
-          FFMPEG_DIR="$(find . -maxdepth 1 -type d -name 'ffmpeg-*' | head -1)"
-          if [ -z "$FFMPEG_DIR" ]; then
-            echo "ERROR: FFmpeg directory not found."
-            exit 1
-          fi
-          echo "FFmpeg directory:"
-          echo "$FFMPEG_DIR"
-          if [ -f "$FFMPEG_DIR/bin/ffmpeg" ] && \
-             [ -f "$FFMPEG_DIR/bin/ffprobe" ]; then
-            echo "Found FFmpeg binaries in bin/"
-            sudo cp "$FFMPEG_DIR/bin/ffmpeg" /usr/local/bin/ffmpeg
-            sudo cp "$FFMPEG_DIR/bin/ffprobe" /usr/local/bin/ffprobe
-          elif [ -f "$FFMPEG_DIR/ffmpeg" ] && \
-               [ -f "$FFMPEG_DIR/ffprobe" ]; then
-            echo "Found FFmpeg binaries in root directory."
-            sudo cp "$FFMPEG_DIR/ffmpeg" /usr/local/bin/ffmpeg
-            sudo cp "$FFMPEG_DIR/ffprobe" /usr/local/bin/ffprobe
-          else
-            echo "ERROR: Could not find FFmpeg binaries."
-            echo "Directory contents:"
-            find "$FFMPEG_DIR" -maxdepth 3 -type f | head -100
-            exit 1
-          fi
-          sudo chmod +x /usr/local/bin/ffmpeg
-          sudo chmod +x /usr/local/bin/ffprobe
-          rm -rf ffmpeg.tar.xz "$FFMPEG_DIR"
-          echo ""
-          echo "FFmpeg version:"
-          ffmpeg -version | head -1
-          echo ""
-          echo "FFprobe version:"
-          ffprobe -version | head -1
-          echo ""
-          echo "FFmpeg installation successful."
-
+        run: bash scripts/install_ffmpeg.sh
       # ============================================================
       # 6. INSTALL LIBREOFFICE + POPPLER (for real .pptx -> slide-frame rendering)
       #    NEW in v3.1.0 — required for the python-pptx slide deck pipeline.
