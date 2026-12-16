@@ -123,7 +123,7 @@ jobs:
           KOKORO_MODEL_DIR: "models/kokoro"
           SHORTS_PUBLISH_IST_HOURS: "18,23"
           SHORTS_MAX_SECONDS: "58"
-          EXPECTED_CHANNEL_HANDLE: "devopsgeniuszone"
+          EXPECTED_CHANNEL_HANDLE: "howthingsrun786"  # channel renamed from @devopsgeniuszone (Dec 2026)
           TEST_MODE: ${{ inputs.test_mode }}
           COUNT: ${{ inputs.count }}
           USE_AI_HOST: ${{ inputs.use_ai_host }}

@@ -602,7 +602,7 @@ jobs:
           # Hour (IST, 0-23) YouTube makes the video public. "off" = publish
           # immediately on upload.
           PUBLISH_AT_IST_HOUR: "21"
-          EXPECTED_CHANNEL_HANDLE: "devopsgeniuszone"
+          EXPECTED_CHANNEL_HANDLE: "howthingsrun786"  # channel renamed from @devopsgeniuszone (Dec 2026)
           YOUTUBE_TARGET_AUDIENCE: "US"
           CONTENT_LANGUAGE: "en-US"
           TZ: "Asia/Kolkata"
@@ -648,7 +648,7 @@ jobs:
           echo "${{ github.event_name }}"
           echo ""
           echo "Channel:"
-          echo "@devopsgeniuszone"
+          echo "@howthingsrun786"
           echo ""
           echo "Target audience:"
           echo "US"

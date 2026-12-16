@@ -355,8 +355,8 @@ SCOPES = [
 IST_TIMEZONE = ZoneInfo("Asia/Kolkata")
 
 CHANNEL_NAME = "DevOps Genius Zone"
-CHANNEL_BRAND = "@devopsgeniuszone"
-CHANNEL_URL = "https://youtube.com/@devopsgeniuszone"
+CHANNEL_BRAND = "@howthingsrun786"
+CHANNEL_URL = "https://youtube.com/@howthingsrun786"
 
 # Series/curriculum identity — bumped whenever TOPICS_365 is swapped out for
 # a new content series. day_num (and the "Day X of 365" thumbnail/title
