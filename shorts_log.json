@@ -798,5 +798,21 @@
     "content_source": "gemini:gemini-flash-lite-latest",
     "contains_synthetic_media": false,
     "test_mode": false
+  },
+  {
+    "date": "2026-12-16",
+    "slot": 0,
+    "index": 46,
+    "format": "MISTAKE",
+    "area": "Terraform",
+    "title": "Terraform production mistake destroying databases fixed",
+    "video_id": "KTRs8TY8on8",
+    "url": "https://youtube.com/shorts/KTRs8TY8on8",
+    "duration_sec": 45.6,
+    "host": false,
+    "terminal_scenes": 2,
+    "content_source": "gemini:gemini-flash-latest",
+    "contains_synthetic_media": false,
+    "test_mode": false
   }
 ]
