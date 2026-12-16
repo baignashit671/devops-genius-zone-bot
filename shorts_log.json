@@ -814,5 +814,37 @@
     "content_source": "gemini:gemini-flash-latest",
     "contains_synthetic_media": false,
     "test_mode": false
+  },
+  {
+    "date": "2026-12-17",
+    "slot": 0,
+    "index": 47,
+    "format": "VERSUS",
+    "area": "Monitoring with Prometheus and Grafana",
+    "title": "Prometheus rate vs irate: Stop Picking The Wrong One",
+    "video_id": "FM0PQ-1axs0",
+    "url": "https://youtube.com/shorts/FM0PQ-1axs0",
+    "duration_sec": 48.7,
+    "host": false,
+    "terminal_scenes": 2,
+    "content_source": "gemini:gemini-flash-latest",
+    "contains_synthetic_media": false,
+    "test_mode": false
+  },
+  {
+    "date": "2026-12-17",
+    "slot": 1,
+    "index": 48,
+    "format": "CAREER",
+    "area": "Kubernetes",
+    "title": "Kubernetes skills that boost your pay instantly",
+    "video_id": "vA0Vj_9w7N0",
+    "url": "https://youtube.com/shorts/vA0Vj_9w7N0",
+    "duration_sec": 36.5,
+    "host": false,
+    "terminal_scenes": 0,
+    "content_source": "gemini:gemini-flash-lite-latest",
+    "contains_synthetic_media": false,
+    "test_mode": false
   }
 ]
