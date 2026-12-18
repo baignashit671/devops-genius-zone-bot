@@ -846,5 +846,37 @@
     "content_source": "gemini:gemini-flash-lite-latest",
     "contains_synthetic_media": false,
     "test_mode": false
+  },
+  {
+    "date": "2026-12-18",
+    "slot": 0,
+    "index": 49,
+    "format": "ROADMAP",
+    "area": "Linux for DevOps",
+    "title": "Linux roadmap US hiring managers actually expect",
+    "video_id": "AYvYNmMHJnM",
+    "url": "https://youtube.com/shorts/AYvYNmMHJnM",
+    "duration_sec": 33.2,
+    "host": false,
+    "terminal_scenes": 0,
+    "content_source": "gemini:gemini-flash-lite-latest",
+    "contains_synthetic_media": false,
+    "test_mode": false
+  },
+  {
+    "date": "2026-12-18",
+    "slot": 1,
+    "index": 50,
+    "format": "TOP_N",
+    "area": "Ansible",
+    "title": "Ansible commands every DevOps engineer needs daily",
+    "video_id": "x8HJOdTLyZo",
+    "url": "https://youtube.com/shorts/x8HJOdTLyZo",
+    "duration_sec": 32.5,
+    "host": false,
+    "terminal_scenes": 4,
+    "content_source": "gemini:gemini-flash-lite-latest",
+    "contains_synthetic_media": false,
+    "test_mode": false
   }
 ]
