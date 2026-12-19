@@ -878,5 +878,37 @@
     "content_source": "gemini:gemini-flash-lite-latest",
     "contains_synthetic_media": false,
     "test_mode": false
+  },
+  {
+    "date": "2026-12-19",
+    "slot": 0,
+    "index": 51,
+    "format": "COMMAND",
+    "area": "AWS",
+    "title": "AWS CLI command that stops massive cloud bills instantly",
+    "video_id": "QXTanf_p_Qw",
+    "url": "https://youtube.com/shorts/QXTanf_p_Qw",
+    "duration_sec": 30.7,
+    "host": false,
+    "terminal_scenes": 1,
+    "content_source": "gemini:gemini-flash-lite-latest",
+    "contains_synthetic_media": false,
+    "test_mode": false
+  },
+  {
+    "date": "2026-12-19",
+    "slot": 1,
+    "index": 52,
+    "format": "INTERVIEW",
+    "area": "DevSecOps",
+    "title": "DevSecOps Interview Question: How Seniors Answer It",
+    "video_id": "lzWRirV5Sz4",
+    "url": "https://youtube.com/shorts/lzWRirV5Sz4",
+    "duration_sec": 30.5,
+    "host": false,
+    "terminal_scenes": 1,
+    "content_source": "gemini:gemini-flash-lite-latest",
+    "contains_synthetic_media": false,
+    "test_mode": false
   }
 ]
